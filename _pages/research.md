@@ -8,19 +8,15 @@ author_profile: true
 
 **Does Climate Disclosure Rule Draft Affect Shareholder Wealth?**  
 with Sankarshan Basu (IIM Bangalore)  
-[Add a three to four sentence abstract here.]
 
 **Green Game in Town: Intra-Industry Spillover Effects of Corporate Green Bond Announcements in the US**  
 with Varun Jindal (IIM Bangalore) and Arun Upadhyay (Florida International University)  
 [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6499859)  
-[Add abstract here.]
 
 **Beyond Fundamentals: How Investor Sentiment Shapes Cross-Border Bond Market Connectedness**  
-[Add abstract here.]
 
 **Returns and Sentiment Connectedness: Evidence from the Global Equity Markets**  
 with [Full name] Mohapatra and [Full name] Rahman  
-[Add abstract here.]
 
 ## Publications
 
