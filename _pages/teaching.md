@@ -21,5 +21,5 @@ As resource person, I conducted a three-hour training session on R programming, 
 
 ## Teaching Cases
 
-* IndiGo: India's Largest Airline Faces Its Darkest Hour (with Sankarshan Basu), Revise and Resubmit, Harvard Business School Publishing
+* IndiGo: India's Largest Airline Faces Its Darkest Hour (with Sankarshan Basu)
 * State Bank of India: Language, Location and Leadership (with Sandeep Puri and Keisham Babeecha)
