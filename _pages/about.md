@@ -22,4 +22,4 @@ During my doctoral studies, I was a Visiting Scholar at the Indian Institute of 
 * Junior Research Fellowship, University Grants Commission, Government of India, 2020
 * University Gold Medal and Madan Mohan Maji Gold Medal, University of Burdwan, 2020
 
-**Contact:** souravp21@iimbg.ac.in | [Download CV](/files/Sourav_Prasad_CV.pdf)
+**Contact:** souravp21@iimbg.ac.in
